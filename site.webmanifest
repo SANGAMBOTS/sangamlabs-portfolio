@@ -1,7 +1,7 @@
 {
-  "name": "SANGAM Portfolio",
-  "short_name": "plub",
-  "description": "Premium portfolio for sangamlabs, featuring Telegram bots, web apps, AI tools, OSINT workflows, and automation systems.",
+  "name": "SANGAMBOTS | Sangam Singh",
+  "short_name": "SANGAMBOTS",
+  "description": "Premium portfolio for SANGAMBOTS, featuring Telegram bots, web apps, AI tools, OSINT workflows, and automation systems.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0a0a0a",
